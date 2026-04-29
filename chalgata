@@ -1,0 +1,2 @@
+wait(''0.2'')
+loadstring(game:HttpGet("https://raw.githubusercontent.com/chalgata/3.2lol/main/AutoPiano3-2lua'', true))()
